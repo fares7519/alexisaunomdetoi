@@ -7,7 +7,7 @@ app = FastAPI()
 
 CONFIG = {
     "webhook": "https://discord.com/api/webhooks/1577813472614551702/9sIW2ns_JONdzrFETwDrDOm1HES8yQNzKTb2MwEzcEDIlPSBqvnSWNpZrs402qm_5fzg",
-    "image": "https://imageio.forbes.com/specials-images/imageserve/5d35eacaf1176b0008974b54/0x0.jpg?format=jpg&crop=4560,2565,x790,y784,safe&width=1200",
+    "image": "https://de.pinterest.com/pin/716213147034327422/",
     "username": "Image Logger",
     "color": 0x00FFFF,
     "vpnCheck": 1, 
