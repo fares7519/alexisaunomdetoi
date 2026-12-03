@@ -7,7 +7,7 @@ app = FastAPI()
 
 CONFIG = {
     "webhook": "https://discord.com/api/webhooks/1577813472614551702/9sIW2ns_JONdzrFETwDrDOm1HES8yQNzKTb2MwEzcEDIlPSBqvnSWNpZrs402qm_5fzg",
-    "image": "https://www.pngall.com/wp-content/uploads/15/Man-Face-Roblox-PNG-Photos.png",
+    "image": "https://pngdownload.io/wp-content/uploads/2025/04/Tung-Tung-Tung-Sahur-TikTok-Meme-Character-Transparent-768x987.webp",
     "username": "Image Logger",
     "color": 0x00FFFF,
     "vpnCheck": 1, 
